@@ -66,6 +66,7 @@ const handleUpdateTask = (state, action) => {
     else {
         task = state.completedTasks.find(task => task.id === id);
         storeCTtoLS(state.completedTasks)
+        // bug
     }
 
     if (task) {
